@@ -12,7 +12,7 @@
     <a href="about.html" class="hidden md:block navbar-cta px-5 py-2 rounded-full text-xs font-bold transition-all">Let's Talk</a>
     
     <!-- Mobile Menu Button -->
-    <button id="mobile-menu-btn" class="md:hidden navbar-menu-btn"><i data-lucide="menu"></i></button>
+    <button id="mobile-menu-btn" aria-label="Open menu" class="md:hidden navbar-menu-btn p-2 -mr-2 flex items-center justify-center min-w-[44px] min-h-[44px]"><i data-lucide="menu"></i></button>
 </nav>
 
 <!-- MOBILE MENU (SMART ADAPTIVE) -->
@@ -20,7 +20,7 @@
     <div class="menu-content mobile-menu-adaptive w-full rounded-b-[40px] px-6 py-6 shadow-2xl relative flex flex-col gap-8 transform transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-[.opacity-0]:-translate-y-full">
         <div class="w-full flex justify-between items-center">
              <span class="text-2xl font-bold tracking-tight mobile-menu-logo">Aniket<span class="text-lime">.</span></span>
-             <button id="close-menu-btn" class="w-12 h-12 flex items-center justify-center rounded-full mobile-menu-close transition-colors">
+             <button id="close-menu-btn" aria-label="Close menu" class="w-12 h-12 flex items-center justify-center rounded-full mobile-menu-close transition-colors">
                 <i data-lucide="x" class="w-6 h-6"></i>
              </button>
         </div>

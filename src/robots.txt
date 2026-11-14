@@ -1,3 +1,28 @@
 User-agent: *
 Allow: /
-Sitemap: https://aniketshinde.work/sitemap.xml
+
+# Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Search & Answer Engine Crawlers (AEO / GEO)
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Block AI bulk data scrapers from consuming bandwidth
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+Sitemap: https://aniketbuilds.online/sitemap.xml

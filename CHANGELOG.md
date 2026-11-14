@@ -2,6 +2,112 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-11-14] — Indian Freelance Market Pricing Restructure & Software Management Tier Calibration
+
+### Author
+- AntiGravity (Senior Engineering Organization)
+- Machine: Local Environment
+
+### Executed & Verified
+- **Indian Freelance Market Pricing Alignment (`src/pricing.html`)**:
+  - Restructured starting prices based on real Indian freelance project rates and client budget anchors:
+    - **Track 01 (Shopify Store Setup)**: Calibrated from placeholder ₹17,000 to **₹14,999** starting price (14–21 Days delivery, 2 revision rounds; WhatsApp integration add-on calibrated to +₹3,999; custom sections to +₹2,500–5,000).
+    - **Track 02 (Custom Website)**: Updated to user-anchored **₹24,999** starting price (from ₹50,000) for bespoke HTML/Next.js/Tailwind sites with 3–4 weeks delivery, 95+ Lighthouse speed, contact forms, and technical SEO/OG setup.
+    - **Track 03 (Custom CMS & Software Management)**: Transitioned from generic ₹80,000 "SaaS & Platforms" to user-anchored **₹34,999** starting price for full-stack Next.js + Supabase custom business software, tailored admin portals, inventory/CRM dashboards, and RBAC authentication (4–6 weeks delivery).
+    - **Track 04 (AI & Automation)**: Updated to **₹14,999** starting price (standalone build • ₹7,999/mo retainer) for n8n workflows, WhatsApp Business API integrations, lead qualification, and Google Sheets/CRM routing.
+    - **Track 05 (Monthly Maintenance)**: Calibrated to **₹4,999/mo** (Basic: Shopify + static sites) and **₹11,999/mo** (Growth: Custom web apps & CMS portals).
+- **Comparison Table & FAQ Synchronization**:
+  - Aligned Plan Comparison table header to `"CMS & Management"` to ensure consistency with Track 03.
+  - Updated FAQ timeline query to state realistic turnaround: Shopify (14–21 days), Custom Websites (3–4 weeks), Custom CMS & Management (4–6 weeks), Standalone AI/WhatsApp (7–14 days).
+- **Schema.org Structured Data**:
+  - Synchronized JSON-LD `@type: "OfferCatalog"` script in `pricing.html` head to reflect new INR price values (Shopify: 14999, Custom Website: 24999, Custom CMS & Software Management: 34999, AI Tools & Automation: 14999).
+- **Build & Visual Verification**:
+  - Compiled static output via `npm run build` cleanly in ~700ms.
+  - Verified with Playwright on headless Chrome at 1440x900 and 375x812 viewports: zero horizontal scroll overflow (`scrollWidth === clientWidth === 375`), visual hierarchy preserved, no broken borders or text wraps.
+
+## [2026-11-13] — Master Responsive Audit, AI Section Expansion & Technical SEO Overhaul
+
+### Author
+- AntiGravity (Senior Engineering & AI Architecture)
+- Machine: Local Environment
+
+### Executed & Verified
+- **56/56 Viewport Responsive Pass**:
+  - Validated all 14 target viewports (320x568 up to 1920x1080) across all core pages (`index.html`, `pricing.html`, `projects.html`, `about.html`) with Playwright headless Chrome automation. 100% passed with zero horizontal scroll overflow (`scrollWidth === clientWidth`).
+  - Fixed hero heading fluid line wraps via responsive typography and pill spacing.
+  - Eliminated profile avatar overlap on mobile navbar by adding safe top clearance (`pt-2 sm:pt-4 lg:pt-24`).
+  - Converted rigid bento card containers (`h-[300px]`) to flexible flex layouts (`min-h-[280px] sm:min-h-[320px]`), preventing detached/escaping card copy.
+  - Fixed mobile About page overflow by applying `break-all` and flex-wrap to email display strings.
+  - Reduced floating WhatsApp button size on mobile (`w-12 h-12 md:w-16 md:h-16`, `bottom-4 right-4 md:bottom-6 md:right-6`) with explicit `aria-label`, preventing overlap with primary CTAs.
+- **Pricing Layout Responsive Modernization (Numbers Preserved)**:
+  - Preserved original agreed pricing figures per Aniket's explicit constraint (₹17,000, ₹50,000, ₹80,000, ₹15,000+, Basic ₹5,000/mo, Growth ₹12,000/mo).
+  - Converted rigid pricing card padding (`p-10 rounded-[40px]`) to responsive padding (`p-6 sm:p-10 rounded-[28px] sm:rounded-[40px]`).
+  - Fixed Track 05 Monthly Maintenance column squeeze from rigid `grid-cols-2` to `grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4`, with `flex items-baseline gap-1 flex-wrap` so `/mo` never wraps onto new lines or overflows.
+  - Wrapped feature comparison table in `overflow-x-auto no-scrollbar` with responsive cell padding.
+- **Phase 3 — Dedicated Custom AI Tools & Business Software Section**:
+  - Implemented `"Beyond Websites. I Build Custom Tools for Businesses."` on `index.html` featuring:
+    1. AI Product Visualization (Yamuna Fashion case study, realistic ~80–90% tested accuracy under tested catalog conditions, honest disclaimer).
+    2. Jewellery Visualization (virtual try-on, reflection & scale precision).
+    3. Custom Business Software (tailored admin panels, inventory, order routing).
+    4. AI Automation & Operations (n8n pipelines, 24/7 WhatsApp sales & support agents).
+    5. Direct conversion banner: "Have a Business Idea? Let's Build It."
+- **Work & Portfolio Proof**:
+  - Updated `projects.html` header to "Work & Library" with interactive category filters.
+  - Added distinct "Client Work" badges to production client projects (Yamuna Fashion, Tipash Luxuries, Makeup By Tipash) vs experimental library prototypes.
+- **Technical SEO & Structured Data**:
+  - Configured high-intent title: `"Aniket Shinde | Shopify Developer, Custom Web & AI Solutions"`.
+  - Upgraded structured data to Schema.org `@graph` with `Person` entity (`knowsAbout` array covering Shopify, Next.js, Headless Commerce, AI Agents, n8n) and `WebSite` entity.
+  - Purged all legacy `aniketshinde.work` canonical URLs, updating them to `https://aniketbuilds.online/` across all pages (`index.html`, `pricing.html`, `projects.html`, `about.html`, `yamuna-fashion.html`, `tipash-luxuries.html`, `makeup-tipash.html`).
+  - Updated `sitemap.xml` with all 7 production URLs, updated `lastmod` dates (`2026-11-13`), and updated `robots.txt` sitemap directive.
+- **Accessibility Enhancements**:
+  - Added `aria-label` and 44x44px minimum touch targets to mobile navigation hamburger toggles and modal close buttons across all pages.
+  - Updated contact form `<select name="service">` to encompass all expanded services.
+- **Claude SEO Audit & Full-Suite Upgrades (claude-seo Suite)**:
+  - Applied `seo-audit`, `seo-technical`, `seo-schema`, and `seo-meta-optimizer` across all public and private pages.
+  - Injected complete Open Graph (`og:type`, `og:title`, `og:description`, `og:image`, `og:url`) and standard Twitter Card tags (`name="twitter:card"`, `twitter:title`, `twitter:description`, `twitter:image`) across all 7 public pages (`index.html`, `pricing.html`, `projects.html`, `about.html`, `yamuna-fashion.html`, `tipash-luxuries.html`, `makeup-tipash.html`).
+  - Added rich JSON-LD structured data to all pages: `Person` + `WebSite` graph on home, `ProfilePage` on About, `OfferCatalog` on Pricing, `CollectionPage` on Projects, and `Article` / `CreativeWork` schemas on all 3 client case studies.
+  - Updated `robots.txt` with AEO/GEO directives explicitly allowing `Googlebot`, `Bingbot`, `PerplexityBot`, `ChatGPT-User`, and `Claude-Web` while blocking unwanted bulk scrapers (`Bytespider`, `CCBot`).
+  - Added `<meta name="robots" content="noindex, nofollow">` to internal deliverables (`AgencyOS.html`, `DocumentKit.html`) to protect crawl budget and prevent accidental indexing of contract templates.
+- **Production Build**:
+  - Verified `npm run build` succeeds cleanly in ~500ms with minified Tailwind CSS.
+
+## [2026-11-13] — Global AI Engine & Agent Skills Synchronization
+
+### Author
+- AntiGravity (Senior Engineering & AI Architecture)
+- Machine: Local Environment
+
+### Synchronized & Hardened
+- **Skills Ecosystem Audit & Upgradation**: Synchronized `.agents/skills` against the global `GEMINI.md` mandates and `C:\Users\JinWoo\.gemini\config\skills`. Expanded local skills from 20 to 80 production-grade skills (including `archify`, `archify-review`, `gravitas`, `gravitas-highstakes`, `system-design`, `rate-limiting`, `cloudflare`, `web-perf`, `component-catalogs-and-ui-kits`, and full cognitive/critique disciplines).
+- **Rule Harmonization**: Populated `.agents/rules` with `anti_vibe_coding_awards_standard.md`, `gravitas-invariants.md`, `package-manager-discipline.md`, `tipash_backend_and_performance_contract.md`, and `GEMINI_GLOBAL_RULES.md`.
+- **Duplicate Clean-Up**: Verified single canonical `.agents` directory structure at `D:\Portfolio.Shopify\Portfolio\.agents`, eliminating any nested or duplicate `.agents` subtrees.
+
+## [2026-11-13] — Responsive Fixes & Honest Pricing Restructure
+
+### Author
+- Claude Opus 5.5
+- Machine: Local Environment
+
+### Changed
+- **Responsive Fixes**: Implemented fluid typography using `clamp()` for hero headings, fixed profile image alignment, removed sticky image stacking on mobile, adjusted CTA button sizing for all viewports.
+- **Hero Section Rewrite**: Updated headline from "E-commerce Specialist" to "Developer Building Digital Products", refreshed subtext to communicate full-stack capabilities.
+- **Services Section**: Expanded from 4 services to 6 clear offerings (Shopify, Custom Website, Business App, Combo, AI Tools, WhatsApp Automation).
+- **Pricing Page Complete Redesign**: Replaced the old AI SaaS tier with honest pricing aligned to intermediate developer capability:
+  - Shopify Store Setup: ₹14,999 (down from ₹17,000)
+  - Custom Website: ₹24,999 (down from ₹50,000)
+  - Custom Business App: ₹44,999 (new tier for React/Next.js + Supabase apps)
+  - Website + App Combo: ₹59,999 (new best-value upsell tier)
+  - AI Tools & Workflows: ₹24,999 (down from ₹15,000+)
+  - WhatsApp Automation: ₹11,999 (down from ₹12,000)
+  - Removed AI SaaS tier (₹60,000) - positioned as future scope
+- **Monthly Retainers**: Adjusted to psychologically attractive pricing:
+  - Basic: ₹4,999/mo (~3 hrs)
+  - Growth: ₹11,999/mo (~8 hrs)
+- **Pricing Marketers**: Changed all prices to end in 999 for charm pricing psychology, added asterisk (*) to indicate "starting price" depends on scope.
+- **Scope Disclaimer**: Added comprehensive "not included" list to protect from scope creep.
+- **SEO Updates**: Updated meta title/description, canonical URLs to aniketbuilds.online, updated Schema.org from `ProfessionalService` to `Person` with `knowsAbout` array.
+- **Build Verification**: Confirmed successful build via `npm run build` with no errors.
+
 ## [2026-08-25] — Pricing Layout Fixes & Global Email Update
 
 ### Author

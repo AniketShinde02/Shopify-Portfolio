@@ -34,3 +34,13 @@ build/
 # Client Internal Docs
 src/master_client_agreement.html
 src/client_documents_kit.html
+
+# AI Agent Frameworks & Local Skills Cache
+.agents/
+.claude/
+.gemini/
+
+# Testing & Audit Artifacts
+audit-screenshots/
+test_*.png
+*.log
