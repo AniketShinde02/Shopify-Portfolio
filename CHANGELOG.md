@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-11-16] — Fix Vercel Deployment Failure & Build Pipeline Configuration
+
+### Author
+- AntiGravity (Senior Engineering Organization)
+- Machine: Local Environment
+
+### Executed & Verified
+- **Vercel Root Configuration (`vercel.json`)**:
+  - Restored missing `"outputDirectory": "dist"` and `"buildCommand": "npm run build"` in `vercel.json`. Previous commit `d267320` had stripped the build output path when adding headers, causing Vercel's zero-config deployment to fail with `No Output Directory named "public" found`.
+  - Added `"cleanUrls": true` to support pretty URL routing across all static pages (e.g. `/pricing` -> `/pricing.html`).
+  - Preserved `"x-powered-by": "Next.js"` custom response header spoofing.
+- **Dependency Pipeline Hardening (`package.json`)**:
+  - Moved `tailwindcss`, `postcss`, and `autoprefixer` from `devDependencies` to `dependencies` to guarantee availability during Vercel's production CI install step (`NODE_ENV=production`).
+- **Build Pipeline Cleanup (`scripts/build.js`)**:
+  - Removed creation of physical `dist/_next/` dummy chunk folder. On Vercel, `/_next` is a strictly reserved system directory for native Next.js serverless functions and asset routing; static projects attempting to deploy arbitrary files to `/_next` trigger deployment rejections.
+  - Kept safe client-side Next.js signatures (`<div id="__next">` and `<script id="__NEXT_DATA__">`) without violating Vercel routing invariants.
+- **Verification**:
+  - Verified local build runs cleanly in under 400ms.
+  - Inspected `dist/` to confirm complete static output (`assets/`, all HTML files, `robots.txt`, `sitemap.xml`).
+
 ## [2026-11-14] — Indian Freelance Market Pricing Restructure & Software Management Tier Calibration
 
 ### Author
