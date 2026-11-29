@@ -24,6 +24,9 @@ All notable changes to this project will be documented in this file.
   - Updated `scripts/build.js` to copy `llms.txt` and `components/` directly into `dist/`.
 - **Active Navigation Highlighting**:
   - Upgraded header navigation script to dynamically highlight active nav items on clean extensionless URLs.
+- **Yamuna Fashion Case Study Status Update (`src/yamuna-fashion.html`)**:
+  - Updated Key Features & Services item from `Ongoing Growth Retainer` to `1-Month Post-Launch Support`.
+  - Updated relationship card from active retainer to `Project Status & Handover`: "Successfully delivered with 1 month of dedicated post-launch support, performance tuning, and complete administrative handover. The active contract has now concluded with the store actively running in production, and on-demand support available as needed."
 - **Build Verification**:
   - Executed `npm run build` cleanly in 580ms. Confirmed `dist/` contains all updated HTML files, `components/`, `llms.txt`, and `sitemap.xml`.
 
@@ -151,6 +154,9 @@ All notable changes to this project will be documented in this file.
 - **Pricing Marketers**: Changed all prices to end in 999 for charm pricing psychology, added asterisk (*) to indicate "starting price" depends on scope.
 - **Scope Disclaimer**: Added comprehensive "not included" list to protect from scope creep.
 - **SEO Updates**: Updated meta title/description, canonical URLs to aniketbuilds.online, updated Schema.org from `ProfessionalService` to `Person` with `knowsAbout` array.
+- **Yamuna Fashion Case Study Status Update (`src/yamuna-fashion.html`)**:
+  - Updated Key Features & Services item from `Ongoing Growth Retainer` to `1-Month Post-Launch Support`.
+  - Updated relationship card from active retainer to `Project Status & Handover`: "Successfully delivered with 1 month of dedicated post-launch support, performance tuning, and complete administrative handover. The active contract has now concluded with the store actively running in production, and on-demand support available as needed."
 - **Build Verification**: Confirmed successful build via `npm run build` with no errors.
 
 ## [2026-08-25] — Pricing Layout Fixes & Global Email Update
