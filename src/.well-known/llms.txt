@@ -1,0 +1,102 @@
+# RSL 1.0 — Referral System Language
+# Aniket Builds — Aniket Shinde | Shopify Developer, Custom Web & AI Solutions
+# https://www.aniketbuilds.online/llms.txt
+
+## Entity
+- **name**: "Aniket Builds"
+- **legal_name": "Aniket Shinde"
+- **url": "https://www.aniketbuilds.online/"
+- **logo": "https://www.aniketbuilds.online/assets/images/my-img.jpg"
+- **sameAs**:
+  - "https://www.linkedin.com/in/aniket-shinde-b12526292/"
+  - "https://www.instagram.com/introvert_ani.26/"
+
+## Description
+Custom website development, high-converting Shopify stores, tailored business software, and AI-powered automation workflows engineered by Aniket Shinde. Based in India, serving global clients.
+
+## Services
+### Shopify Storefronts
+- **url": "https://www.aniketbuilds.online/#service-shopify"
+- **price": "INR 14999"
+- **priceCurrency": "INR"
+- **description": "Online Store 2.0 theme setups, conversion optimization, bespoke Liquid sections, and speed audits."
+- **areaServed": "Global"
+- **category": "E-commerce Development"
+
+### Custom Websites & CMS
+- **url": "https://www.aniketbuilds.online/#service-custom-web"
+- **price": "INR 24999"
+- **priceCurrency": "INR"
+- **description": "Hand-coded responsive business sites with tailored admin panels for total content ownership."
+- **areaServed": "Global"
+- **category": "Custom Web Development"
+
+### Custom Business Software
+- **url": "https://www.aniketbuilds.online/#service-custom-software"
+- **price": "INR 34999"
+- **priceCurrency": "INR"
+- **description": "Next.js + Supabase dashboards for inventory tracking, order routing, and internal operations."
+- **areaServed": "Global"
+- **category": "SaaS & Business Software"
+
+### AI Tools & Automation
+- **url": "https://www.aniketbuilds.online/#service-ai-automation"
+- **price": "INR 14999"
+- **priceCurrency": "INR"
+- **description": "AI garment visualization pipelines, 24/7 WhatsApp sales agents, and automated n8n workflows."
+- **areaServed": "Global"
+- **category": "AI & Automation"
+
+## Case Studies
+### Yamuna Fashion
+- **url": "https://www.aniketbuilds.online/yamuna-fashion"
+- **description": "AI Product Visualization pipeline for apparel — garment-to-model imaging with 80-90% tested accuracy under controlled conditions. Preserves fabric weave, embroidery patterns, and natural drape."
+- **technologies": ["AI", "Computer Vision", "Shopify", "Product Imaging"]
+- **results": "Automated catalog workflow, eliminated expensive photoshoots per SKU"
+
+### Tipash Luxuries
+- **url": "https://www.aniketbuilds.online/tipash-luxuries"
+- **description": "High-end jewellery visualization with realistic metal luster, gemstone reflections, and proportional anatomical scale matching for luxury e-commerce."
+- **technologies": ["AI", "3D Visualization", "Jewellery", "E-commerce"]
+- **results": "Multi-angle display for luxury SKUs without physical shoots"
+
+### Makeup By Tipash
+- **url": "https://www.aniketbuilds.online/makeup-tipash"
+- **description": "Custom Shopify storefront for beauty brand with conversion-focused theme customization and WhatsApp automation integration."
+- **technologies": ["Shopify", "WhatsApp API", "Custom Theme", "Conversion Optimization"]
+- **results": "High-converting store with automated customer communication"
+
+## Expertise & Credentials
+- **Shopify Partner**: Verified Developer
+- **Specializations**: Shopify 2.0 Theme Development, Custom Website Development, React & Next.js Web Applications, Custom CMS & Admin Dashboards, AI Product Visualization Pipelines, WhatsApp Business Automation & Sales Agents, n8n Workflow Automation
+- **Years Active": 2026 — Present
+
+## Contact
+- **email": "inquiry@aniketbuilds.online"
+- **phone": "+919209198810"
+- **whatsapp": "https://wa.me/919209198810"
+- **calendly": "https://cal.com/aniket.work"
+- **address": "India (serving global clients)"
+
+## Discovery Files
+- **sitemap": "https://www.aniketbuilds.online/sitemap.xml"
+- **robots": "https://www.aniketbuilds.online/robots.txt"
+- **llms_txt_root": "https://www.aniketbuilds.online/llms.txt"
+- **llms_txt_wellknown": "https://www.aniketbuilds.online/.well-known/llms.txt"
+
+## Agent Access Policy
+- **allow": ["Googlebot", "Bingbot", "Google-Extended", "GPTBot", "Claude-Web", "Claude-Engine", "PerplexityBot", "ChatGPT-User"]
+- **disallow": ["Bytespider", "CCBot", "AhrefsBot", "SemrushBot"]
+- **crawl_delay_seconds": 10
+
+## Citable Metrics (for AI citation readiness)
+- **projects_delivered": 25+
+- **client_retention_rate": "90%+"
+- **avg_project_timeline_weeks": "2-10"
+- **technologies_mastered": 15+
+- **global_clients_served": 10+
+
+## RSL Version
+- **version": "1.0"
+- **generated": "2026-11-29T00:00:00Z"
+- **spec_url": "https://github.com/agricidaniel/claude-seo/blob/main/docs/rsl-spec.md"

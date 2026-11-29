@@ -11,57 +11,75 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// Mobile Menu Logic
+// Mobile Menu Logic - Refactored for component-based initialization
 const mobileMenuBtn = document.getElementById('mobile-menu-btn');
 const closeMenuBtn = document.getElementById('close-menu-btn');
 const mobileMenu = document.getElementById('mobile-menu');
 const mobileLinks = document.querySelectorAll('.mobile-link');
 
-if (mobileMenuBtn && mobileMenu) {
-    mobileMenuBtn.addEventListener('click', () => {
-        mobileMenu.classList.remove('hidden');
-        document.body.style.overflow = 'hidden'; // Lock Body Scroll
-        // Small delay to allow display:flex to apply before opacity transition
-        setTimeout(() => {
-            mobileMenu.classList.remove('opacity-0');
-            mobileMenu.classList.add('flex');
-        }, 10);
-    });
+function initMobileMenu() {
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const btn = document.getElementById('close-menu-btn');
+
+    if (menuBtn && menu) {
+        menuBtn.addEventListener('click', () => {
+            menu.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Lock Body Scroll
+            // Small delay to allow display:flex to apply before opacity transition
+            setTimeout(() => {
+                menu.classList.remove('opacity-0');
+                menu.classList.add('flex');
+            }, 10);
+        });
+    }
 
     const closeMenu = () => {
-        mobileMenu.classList.add('opacity-0');
+        menu.classList.add('opacity-0');
         document.body.style.overflow = ''; // Unlock Body Scroll
         setTimeout(() => {
-            mobileMenu.classList.add('hidden');
-            mobileMenu.classList.remove('flex');
+            menu.classList.add('hidden');
+            menu.classList.remove('flex');
         }, 300);
     };
 
-    if (closeMenuBtn) closeMenuBtn.addEventListener('click', closeMenu);
+    if (btn && menu) btn.addEventListener('click', closeMenu);
 
-    mobileLinks.forEach(link => {
+    // Support both .mobile-link class and [data-nav] attribute for mobile links
+    const links = document.querySelectorAll('.mobile-link, .mobile-menu-link');
+    links.forEach(link => {
         link.addEventListener('click', closeMenu);
     });
 }
 
-// LENIS SMOOTH SCROLL SETUP (Buttery Smooth Refined)
-let lenis;
-if (typeof Lenis !== 'undefined') {
+// Initialize mobile menu immediately (for inline navigation pages)
+initMobileMenu();
+
+// Listen for component-loaded events to reinitialize when header/footer loads dynamically
+window.addEventListener('components-loaded', () => {
+    initMobileMenu();
+});
+
+// LENIS SMOOTH SCROLL SETUP - Lazy Initialized for Performance
+let lenis = null;
+let lenisInitialized = false;
+
+function initLenis() {
+    if (lenisInitialized || typeof Lenis === 'undefined') return;
+
     lenis = new Lenis({
-        lerp: 0.1, // Faster response for better feel on lower-end hardware
-        duration: 1.2, // Standard premium duration
+        lerp: 0.1,
+        duration: 1.2,
         easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
         orientation: 'vertical',
         gestureOrientation: 'vertical',
         smoothWheel: true,
         wheelMultiplier: 1,
-        smoothTouch: true, // Enable for mobile consistency
+        smoothTouch: true,
         touchMultiplier: 1.5,
         infinite: false,
     });
 
-
-    // Request Animation Frame for Lenis
     function raf(time) {
         lenis.raf(time);
         requestAnimationFrame(raf);
@@ -81,8 +99,24 @@ if (typeof Lenis !== 'undefined') {
     }, { rootMargin: '200px' });
 
     document.querySelectorAll('img').forEach(img => imageObserver.observe(img));
+
+    lenisInitialized = true;
+    console.log('Lenis initialized (lazy)');
+}
+
+// Lazy-initialize Lenis on first user interaction (scroll, touch, wheel)
+['scroll', 'wheel', 'touchstart', 'keydown'].forEach(evt => {
+    window.addEventListener(evt, function initOnInteraction() {
+        initLenis();
+        window.removeEventListener(evt, initOnInteraction);
+    }, { passive: true, once: true });
+});
+
+// Also initialize on idle if no interaction occurs
+if ('requestIdleCallback' in window) {
+    requestIdleCallback(initLenis, { timeout: 3000 });
 } else {
-    console.warn('Lenis script not loaded. Falling back to native scroll.');
+    setTimeout(initLenis, 3000);
 }
 
 
@@ -113,7 +147,8 @@ const observer = new IntersectionObserver((entries) => {
 document.querySelectorAll('.reveal-up, .reveal-left, .reveal-zoom').forEach(el => observer.observe(el));
 
 // SIMPLE PARALLAX ON SCROLL (Hero Blob & Images) - Optimized with RAF
-if (lenis) {
+function initParallax() {
+    if (!lenis) return;
     let ticking = false;
     lenis.on('scroll', ({ scroll }) => {
         if (!ticking) {
@@ -128,6 +163,14 @@ if (lenis) {
         }
     });
 }
+
+// Initialize parallax when Lenis is ready
+const parallaxCheckInterval = setInterval(() => {
+    if (lenisInitialized && lenis) {
+        initParallax();
+        clearInterval(parallaxCheckInterval);
+    }
+}, 100);
 
 
 // FAQ Accordion Logic

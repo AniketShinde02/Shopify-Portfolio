@@ -1,45 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home Page -->
   <url>
     <loc>https://aniketbuilds.online/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+  <!-- Projects Page -->
   <url>
     <loc>https://aniketbuilds.online/projects</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Pricing Page -->
   <url>
     <loc>https://aniketbuilds.online/pricing</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- About/Contact Page -->
   <url>
     <loc>https://aniketbuilds.online/about</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- Case Study: Yamuna Fashion -->
   <url>
     <loc>https://aniketbuilds.online/yamuna-fashion</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- Case Study: Tipash Luxuries -->
   <url>
     <loc>https://aniketbuilds.online/tipash-luxuries</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- Case Study: Makeup Tipash -->
   <url>
     <loc>https://aniketbuilds.online/makeup-tipash</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <!-- Legal Page: Privacy Policy -->
+  <url>
+    <loc>https://aniketbuilds.online/privacy-policy</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- Legal Page: Terms of Service -->
+  <url>
+    <loc>https://aniketbuilds.online/terms-of-service</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <!-- Agent Discovery: llms.txt -->
+  <url>
+    <loc>https://aniketbuilds.online/llms.txt</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- Agent Discovery: .well-known/llms.txt -->
+  <url>
+    <loc>https://aniketbuilds.online/.well-known/llms.txt</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <!-- Legal Page: Cookie Policy -->
+  <url>
+    <loc>https://aniketbuilds.online/cookie-policy</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>

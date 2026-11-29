@@ -41,6 +41,12 @@
             if (typeof lucide !== 'undefined') {
                 lucide.createIcons();
             }
+
+            // Dispatch custom event to notify other scripts (like mobile menu) that components are loaded
+            document.dispatchEvent(new CustomEvent('components-loaded', {
+                bubbles: true,
+                cancelable: true
+            }));
         } catch (error) {
             console.error(`Error loading component ${componentName}:`, error);
         }

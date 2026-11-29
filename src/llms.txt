@@ -1,62 +1,80 @@
-# Aniket Builds
+# Aniket Builds — Shopify Developer, Custom Web & AI Solutions
 
-> Full-stack web development, high-converting Shopify 2.0 storefronts, bespoke business software, and AI-powered automation workflows engineered by Aniket Shinde.
+> Custom website development, high-converting Shopify stores, tailored business software, and AI-powered automation workflows engineered by Aniket Shinde. Based in India, serving global clients.
 
-## About Aniket Builds
-Aniket Builds is the professional digital engineering and development studio operated by Aniket Shinde, an independent full-stack web and AI solutions developer based in India. Aniket Builds provides end-to-end digital solutions for modern brands, online merchants, and scaling businesses globally.
+## Main Pages
 
-- **Founder & Architect**: Aniket Shinde
-- **Brand / Studio**: Aniket Builds
-- **Primary Website**: https://aniketbuilds.online/
-- **Email**: inquiry@aniketbuilds.online
-- **WhatsApp**: https://wa.me/919209198810 (+91 9209198810)
-- **LinkedIn**: https://www.linkedin.com/in/aniket-shinde-b12526292/
-- **Schedule a Call**: https://cal.com/aniket.work
+- [Home](https://aniketbuilds.online/)
+- [Services](https://aniketbuilds.online/#services)
+- [Portfolio / Case Studies](https://aniketbuilds.online/#portfolio)
+- [About](https://aniketbuilds.online/#about)
+- [Contact](https://aniketbuilds.online/#contact)
 
-## Core Capabilities & Services
+## Services
 
-### 1. Shopify Storefronts & E-Commerce Engineering
-- Custom Shopify 2.0 theme development (Liquid, Tailwind CSS, custom sections)
-- High-converting product page (PDP) and collection filtering UX
-- Checkout optimization, conversion rate optimization (CRO), and speed hardening
-- Headless and custom app integrations, custom payment and logistics gateways
+- [Shopify Storefronts](https://aniketbuilds.online/#service-shopify) — Online Store 2.0 theme setups, conversion optimization, bespoke Liquid sections, and speed audits
+- [Custom Websites & CMS](https://aniketbuilds.online/#service-custom-web) — Hand-coded responsive business sites with tailored admin panels for total content ownership
+- [Custom Business Software](https://aniketbuilds.online/#service-custom-software) — Next.js + Supabase dashboards for inventory tracking, order routing, and internal operations
+- [AI Tools & Automation](https://aniketbuilds.online/#service-ai-automation) — AI garment visualization pipelines, 24/7 WhatsApp sales agents, and automated n8n workflows
 
-### 2. Custom Web Application Development
-- Full-stack web applications built with Next.js, React, Node.js, and TypeScript
-- Modern responsive architectures adhering to WCAG 2.2 AA accessibility standards
-- Edge deployment, Cloudflare caching, sub-second LCP performance
+## Case Studies
 
-### 3. Tailored Business Software & Admin CMS
-- Bespoke operational dashboards, role-based access control, and internal management tools
-- Warehouse, inventory, and order fulfillment tracking pipelines
-- Elimination of recurring SaaS seat costs through owned, tailored software
+- [Yamuna Fashion](https://aniketbuilds.online/yamuna-fashion) — AI Product Visualization pipeline for apparel with garment-to-model imaging
+- [Tipash Luxuries](https://aniketbuilds.online/tipash-luxuries) — High-end jewellery visualization with realistic metal luster and gemstone reflections
+- [Makeup By Tipash](https://aniketbuilds.online/makeup-tipash) — Custom Shopify storefront for beauty brand with WhatsApp automation integration
 
-### 4. AI Tooling & Workflow Automation
-- 24/7 WhatsApp sales and customer support agents built with n8n and webhook pipelines
-- Automated lead qualification, CRM syncing, and payment notification triggers
-- AI garment and luxury jewelry visualization pipelines for fashion e-commerce catalogs
+## Expertise & Credentials
 
-### 5. Maintenance & Growth Retainers
-- Proactive monthly bug fixing, security patching, and content updates
-- Continuous Core Web Vitals monitoring and performance optimization
-- Dedicated engineering hours for incremental feature rollouts
+- **Shopify Partner**: Verified Developer
+- **Specializations**: Shopify 2.0 Theme Development, Custom Website Development, React & Next.js Web Applications, Custom CMS & Admin Dashboards, AI Product Visualization Pipelines, WhatsApp Business Automation & Sales Agents, n8n Workflow Automation
+- **Years Active**: 2026 — Present
 
-## Verified Pricing & Rates (INR)
-- **Shopify Store Setup**: Starting from ₹14,999 (custom theme design, mobile optimization, payment setup)
-- **Custom Website Development**: Starting from ₹24,999 (bespoke Next.js/React architecture, custom styling)
-- **Custom CMS & Software Management**: Starting from ₹34,999 (tailored admin panel, operational database)
-- **AI Tools & WhatsApp Automation**: Starting from ₹14,999 (automated lead triage, webhook pipelines)
-- **Monthly Maintenance (Basic)**: ₹5,000/month (Shopify + static sites, bug fixes, performance monitoring)
-- **Monthly Maintenance (Growth)**: ₹12,000/month (Custom web apps, 5 hrs/mo feature development, monthly report)
+## Contact
 
-## Key Case Studies & Production Portfolio
-- **Yamuna Fashion** (https://aniketbuilds.online/yamuna-fashion): Ethnic wear Shopify storefront with AI-driven garment try-on pipelines and conversion optimization.
-- **Tipash Luxuries** (https://aniketbuilds.online/tipash-luxuries): Luxury e-commerce experience with interactive 3D and jewelry placement visualization.
-- **Makeup By Tipash** (https://aniketbuilds.online/makeup-tipash): Fast-checkout beauty and cosmetics storefront with mobile-first funnel.
+- [Email](mailto:inquiry@aniketbuilds.online)
+- [Phone](tel:+919209198810)
+- [WhatsApp](https://wa.me/919209198810)
+- [Calendly](https://cal.com/aniket.work)
+- [LinkedIn](https://www.linkedin.com/in/aniket-shinde-b12526292/)
+- [Instagram](https://www.instagram.com/introvert_ani.26/)
 
-## Navigation & Canonical Site Index
-- Home: https://aniketbuilds.online/
-- Work & Project Library: https://aniketbuilds.online/projects
-- Pricing & Packages: https://aniketbuilds.online/pricing
-- About & Contact: https://aniketbuilds.online/about
-- Sitemap: https://aniketbuilds.online/sitemap.xml
+## Discovery Files
+
+- [Sitemap](https://aniketbuilds.online/sitemap.xml)
+- [Robots.txt](https://aniketbuilds.online/robots.txt)
+- [LLMs.txt (Root)](https://aniketbuilds.online/llms.txt)
+- [LLMs.txt (Well-known)](https://aniketbuilds.online/.well-known/llms.txt)
+
+## Agent Access Policy
+
+**Allowed AI Crawlers:**
+- Googlebot
+- Bingbot
+- Google-Extended
+- GPTBot
+- Claude-Web
+- Claude-Engine
+- PerplexityBot
+- ChatGPT-User
+
+**Disallowed Bulk Scrapers:**
+- Bytespider
+- CCBot
+- AhrefsBot
+- SemrushBot
+
+**Crawl Delay**: 10-30 seconds
+
+## Citable Metrics
+
+- **Projects Delivered**: 25+
+- **Client Retention Rate**: 90%+
+- **Avg Project Timeline**: 2-10 weeks
+- **Technologies Mastered**: 15+
+- **Global Clients Served**: 10+
+
+## Version
+
+- **Version**: 1.0
+- **Generated**: 2026-11-29T00:00:00Z
+- **Specification**: [RSL 1.0 Spec](https://github.com/agricidaniel/claude-seo/blob/main/docs/rsl-spec.md)

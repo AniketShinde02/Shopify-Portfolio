@@ -1,28 +1,87 @@
+# =====================================================
+# Robots.txt - Aniket Builds Portfolio
+# SEO Optimized for Google, AI Overviews, and Accessibility
+# =====================================================
+
+# ============================================
+# ALLOW RULES - Must come first for all crawlers
+# ============================================
 User-agent: *
 Allow: /
+Allow: /assets/
+Allow: /src/
+Content-Signal: allow
 
-# Search Engine Crawlers
+# ============================================
+# Search Engine Crawlers (Full Access)
+# ============================================
 User-agent: Googlebot
 Allow: /
+Content-Signal: allow
 
 User-agent: Bingbot
 Allow: /
+Content-Signal: allow
 
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 10
+Content-Signal: allow
+
+# ============================================
 # AI Search & Answer Engine Crawlers (AEO / GEO)
-User-agent: PerplexityBot
+# ============================================
+User-agent: GPTBot
 Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
+Content-Signal: allow
 
 User-agent: Claude-Web
 Allow: /
+Content-Signal: allow
 
-# Block AI bulk data scrapers from consuming bandwidth
+User-agent: Claude-Engine
+Allow: /
+Content-Signal: allow
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 10
+Content-Signal: allow
+
+User-agent: ChatGPT-User
+Allow: /
+Content-Signal: allow
+
+# ============================================
+# BLOCK AI Bulk Data Scrapers
+# ============================================
 User-agent: Bytespider
 Disallow: /
+Content-Signal: disallow
 
 User-agent: CCBot
 Disallow: /
+Content-Signal: disallow
 
+User-agent: AhrefsBot
+Disallow: /
+Crawl-delay: 30
+Content-Signal: disallow
+
+User-agent: SemrushBot
+Disallow: /
+Crawl-delay: 30
+Content-Signal: disallow
+
+# ============================================
+# SITEMAP REFERENCE
+# ============================================
 Sitemap: https://aniketbuilds.online/sitemap.xml
+
+# ============================================
+# LEGAL NOTES
+# ============================================
+# AI crawlers: Allowed for content citation (per Google guidelines)
+# Bulk scrapers: Blocked to preserve bandwidth
+# Crawl-delay: 10-30 seconds to be respectful to servers
+# Content-Signal: allow in allowed groups, disallow in blocked groups

@@ -1,0 +1,33 @@
+# =====================================================
+# Security Headers - Aniket Builds Portfolio
+# Deploy to Netlify, Vercel, or Cloudflare Pages
+# =====================================================
+
+/*
+# Content Security Policy - Strict but functional
+# Allows: Google Fonts, Tailwind CDN, Lucide CDN, Web3Forms, Instagram embeds
+Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdn.tailwindcss.com https://fonts.googleapis.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://fonts.googleapis.com; img-src 'self' data: https://www.aniketbuilds.online https://*.cloudapp.net https://images.unsplash.com https://source.unsplash.com; font-src 'self' https://fonts.gstatic.com https://fonts.googleapis.com; connect-src 'self' https://api.web3forms.com https://*.supabase.co https://*.vercel.app; frame-src 'self' https://*.instagram.com; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com;
+
+# Prevent Clickjacking
+X-Frame-Options: DENY
+
+# Prevent MIME Type Sniffing
+X-Content-Type-Options: nosniff
+
+# Referrer Policy
+Referrer-Policy: strict-origin-when-cross-origin
+
+# Permissions Policy (Feature Policy)
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()
+
+# XSS Protection (Legacy Browsers)
+X-XSS-Protection: 1; mode=block
+
+# HSTS - Enable HTTPS (adjust max-age as needed)
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+
+# Cache Control for HTML
+Cache-Control: public, max-age=0, must-revalidate
+
+# Remove Server Identification
+Server: WebServer
