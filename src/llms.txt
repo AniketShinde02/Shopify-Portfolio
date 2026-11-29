@@ -1,0 +1,62 @@
+# Aniket Builds
+
+> Full-stack web development, high-converting Shopify 2.0 storefronts, bespoke business software, and AI-powered automation workflows engineered by Aniket Shinde.
+
+## About Aniket Builds
+Aniket Builds is the professional digital engineering and development studio operated by Aniket Shinde, an independent full-stack web and AI solutions developer based in India. Aniket Builds provides end-to-end digital solutions for modern brands, online merchants, and scaling businesses globally.
+
+- **Founder & Architect**: Aniket Shinde
+- **Brand / Studio**: Aniket Builds
+- **Primary Website**: https://aniketbuilds.online/
+- **Email**: inquiry@aniketbuilds.online
+- **WhatsApp**: https://wa.me/919209198810 (+91 9209198810)
+- **LinkedIn**: https://www.linkedin.com/in/aniket-shinde-b12526292/
+- **Schedule a Call**: https://cal.com/aniket.work
+
+## Core Capabilities & Services
+
+### 1. Shopify Storefronts & E-Commerce Engineering
+- Custom Shopify 2.0 theme development (Liquid, Tailwind CSS, custom sections)
+- High-converting product page (PDP) and collection filtering UX
+- Checkout optimization, conversion rate optimization (CRO), and speed hardening
+- Headless and custom app integrations, custom payment and logistics gateways
+
+### 2. Custom Web Application Development
+- Full-stack web applications built with Next.js, React, Node.js, and TypeScript
+- Modern responsive architectures adhering to WCAG 2.2 AA accessibility standards
+- Edge deployment, Cloudflare caching, sub-second LCP performance
+
+### 3. Tailored Business Software & Admin CMS
+- Bespoke operational dashboards, role-based access control, and internal management tools
+- Warehouse, inventory, and order fulfillment tracking pipelines
+- Elimination of recurring SaaS seat costs through owned, tailored software
+
+### 4. AI Tooling & Workflow Automation
+- 24/7 WhatsApp sales and customer support agents built with n8n and webhook pipelines
+- Automated lead qualification, CRM syncing, and payment notification triggers
+- AI garment and luxury jewelry visualization pipelines for fashion e-commerce catalogs
+
+### 5. Maintenance & Growth Retainers
+- Proactive monthly bug fixing, security patching, and content updates
+- Continuous Core Web Vitals monitoring and performance optimization
+- Dedicated engineering hours for incremental feature rollouts
+
+## Verified Pricing & Rates (INR)
+- **Shopify Store Setup**: Starting from ₹14,999 (custom theme design, mobile optimization, payment setup)
+- **Custom Website Development**: Starting from ₹24,999 (bespoke Next.js/React architecture, custom styling)
+- **Custom CMS & Software Management**: Starting from ₹34,999 (tailored admin panel, operational database)
+- **AI Tools & WhatsApp Automation**: Starting from ₹14,999 (automated lead triage, webhook pipelines)
+- **Monthly Maintenance (Basic)**: ₹5,000/month (Shopify + static sites, bug fixes, performance monitoring)
+- **Monthly Maintenance (Growth)**: ₹12,000/month (Custom web apps, 5 hrs/mo feature development, monthly report)
+
+## Key Case Studies & Production Portfolio
+- **Yamuna Fashion** (https://aniketbuilds.online/yamuna-fashion): Ethnic wear Shopify storefront with AI-driven garment try-on pipelines and conversion optimization.
+- **Tipash Luxuries** (https://aniketbuilds.online/tipash-luxuries): Luxury e-commerce experience with interactive 3D and jewelry placement visualization.
+- **Makeup By Tipash** (https://aniketbuilds.online/makeup-tipash): Fast-checkout beauty and cosmetics storefront with mobile-first funnel.
+
+## Navigation & Canonical Site Index
+- Home: https://aniketbuilds.online/
+- Work & Project Library: https://aniketbuilds.online/projects
+- Pricing & Packages: https://aniketbuilds.online/pricing
+- About & Contact: https://aniketbuilds.online/about
+- Sitemap: https://aniketbuilds.online/sitemap.xml

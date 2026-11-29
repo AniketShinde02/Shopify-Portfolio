@@ -52,20 +52,28 @@ files.forEach(file => {
 
         fs.writeFileSync(path.join(distDir, file), content);
         console.log(`📄 Compiled & Spoofed ${file}`);
-    } else if (file === 'robots.txt' || file === 'sitemap.xml') {
+    } else if (file === 'robots.txt' || file === 'sitemap.xml' || file === 'llms.txt') {
         fs.copyFileSync(path.join(srcDir, file), path.join(distDir, file));
         console.log(`📄 Copied ${file}`);
     }
 });
 
 
-// 2. Copy Assets (Images, Fonts, JS)
+// 2. Copy Assets & Components (Images, Fonts, JS, Templates)
 const assetsSrc = path.join(srcDir, 'assets');
 const assetsDist = path.join(distDir, 'assets');
 
 if (fs.existsSync(assetsSrc)) {
     copyRecursiveSync(assetsSrc, assetsDist);
-    console.log('Cc Copied Assets folder');
+    console.log('📦 Copied Assets folder');
+}
+
+const compSrc = path.join(srcDir, 'components');
+const compDist = path.join(distDir, 'components');
+
+if (fs.existsSync(compSrc)) {
+    copyRecursiveSync(compSrc, compDist);
+    console.log('📦 Copied Components folder');
 }
 
 // 3. Generate Config (Environment Variables)

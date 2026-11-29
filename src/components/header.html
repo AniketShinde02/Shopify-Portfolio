@@ -1,15 +1,15 @@
 <!-- STICKY NAVIGATION (SMART ADAPTIVE) -->
 <nav id="navbar" class="navbar-adaptive fixed top-0 w-full z-50 transition-all duration-300 px-6 py-4 flex justify-between items-center shadow-sm">
-    <a href="index.html" class="navbar-logo text-xl font-bold tracking-tight">Aniket<span class="text-lime">.</span></a>
+    <a href="/" class="navbar-logo text-xl font-bold tracking-tight">Aniket<span class="text-lime">.</span></a>
     
     <div class="hidden md:flex gap-8 text-sm font-medium navbar-links">
-        <a href="index.html#work" class="navbar-link transition-colors" data-nav="work">Work</a>
-        <a href="projects.html" class="navbar-link transition-colors" data-nav="projects">Library</a>
-        <a href="pricing.html" class="navbar-link transition-colors" data-nav="pricing">Pricing</a>
-        <a href="about.html" class="navbar-link transition-colors" data-nav="about">About & Contact</a>
+        <a href="/#work" class="navbar-link transition-colors" data-nav="work">Work</a>
+        <a href="projects" class="navbar-link transition-colors" data-nav="projects">Library</a>
+        <a href="pricing" class="navbar-link transition-colors" data-nav="pricing">Pricing</a>
+        <a href="about" class="navbar-link transition-colors" data-nav="about">About & Contact</a>
     </div>
     
-    <a href="about.html" class="hidden md:block navbar-cta px-5 py-2 rounded-full text-xs font-bold transition-all">Let's Talk</a>
+    <a href="about" class="hidden md:block navbar-cta px-5 py-2 rounded-full text-xs font-bold transition-all">Let's Talk</a>
     
     <!-- Mobile Menu Button -->
     <button id="mobile-menu-btn" aria-label="Open menu" class="md:hidden navbar-menu-btn p-2 -mr-2 flex items-center justify-center min-w-[44px] min-h-[44px]"><i data-lucide="menu"></i></button>
@@ -25,13 +25,13 @@
              </button>
         </div>
          <div class="flex flex-col items-center gap-6 w-full pt-4">
-            <a href="index.html#work" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="work">Work</a>
-            <a href="projects.html" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="projects">Library</a>
-            <a href="pricing.html" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="pricing">Pricing</a>
-            <a href="about.html" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="about">About & Contact</a>
+            <a href="/#work" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="work">Work</a>
+            <a href="projects" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="projects">Library</a>
+            <a href="pricing" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="pricing">Pricing</a>
+            <a href="about" class="text-3xl font-bold mobile-menu-link transition-colors" data-nav="about">About & Contact</a>
         </div>
 
-        <a href="about.html" class="w-full py-4 mobile-menu-cta text-center rounded-full font-bold transition-all">
+        <a href="about" class="w-full py-4 mobile-menu-cta text-center rounded-full font-bold transition-all">
             Let's Talk
         </a>
     </div>
@@ -132,17 +132,30 @@ body:not([data-theme="dark"]) .navbar-link.active { color: black; }
 
 <script>
 // Auto-highlight active nav link based on current page
-document.addEventListener('DOMContentLoaded', function() {
-    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
-    const navLinks = document.querySelectorAll('[data-nav]');
-    
-    navLinks.forEach(link => {
-        const linkPage = link.getAttribute('href').split('#')[0];
-        if (linkPage === currentPage || (currentPage === 'index.html' && link.getAttribute('data-nav') === 'work')) {
-            link.classList.add('active');
-        }
-    });
-});
+(function() {
+    function highlightNav() {
+        const rawPath = window.location.pathname.replace(/^\/|\.html$/g, '') || 'index';
+        const navLinks = document.querySelectorAll('[data-nav]');
+        navLinks.forEach(link => {
+            const nav = link.getAttribute('data-nav');
+            if (
+                (rawPath === 'index' && nav === 'work') ||
+                (rawPath === 'projects' && nav === 'projects') ||
+                (rawPath === 'pricing' && nav === 'pricing') ||
+                (rawPath === 'about' && nav === 'about')
+            ) {
+                link.classList.add('active');
+            } else {
+                link.classList.remove('active');
+            }
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', highlightNav);
+    } else {
+        highlightNav();
+    }
+})();
 </script>
 
 

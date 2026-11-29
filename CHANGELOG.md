@@ -2,6 +2,31 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-11-29] — Complete Google Search Console Canonical Alignment, Brand Entity Disambiguation & LLMs.txt Deployment
+
+### Author
+- AntiGravity (Senior Engineering & SEO Architect)
+- Machine: Local Environment
+
+### Executed & Verified
+- **Google Search Console & Canonical 308 Redirect Bug Fix**:
+  - Identified critical indexing conflict: `vercel.json` has `cleanUrls: true` (which 308-redirects `.html` paths to extensionless URLs), while HTML pages and `sitemap.xml` previously referenced `.html` URLs. This caused Google Search Console to flag canonical mismatches, redirect loops, and exclude URLs from Google Search indexing.
+  - Aligned all page canonicals to clean URLs (`/`, `/pricing`, `/projects`, `/about`, `/yamuna-fashion`, `/tipash-luxuries`, `/makeup-tipash`).
+  - Updated all internal navigation, header links, footer links, and case study card links from `.html` to clean extensionless URLs.
+- **Brand Entity Anchor & AI Overview Disambiguation ("Aniket Builds")**:
+  - Addressed Google AI Overview confusion between "Aniket Shinde" personal accounts and "Aniket Builds" digital studio entity.
+  - Updated `<title>` tags across all pages to anchor to `Aniket Builds — Aniket Shinde`.
+  - Added `<meta property="og:site_name" content="Aniket Builds">`, `theme-color`, `author`, `robots`, `googlebot`, and `apple-touch-icon`.
+  - Enhanced Schema.org JSON-LD graph with interconnected `WebSite` (`name: "Aniket Builds"`), `Person` (`name: "Aniket Shinde"`, `alternateName: "Aniket Builds"`), and `ProfessionalService` entities with verified freelance rate ranges (₹14,999 - ₹34,999+).
+- **Sitemap & AI Optimization (GEO / AEO)**:
+  - Synchronized `sitemap.xml` with clean URLs and updated `<lastmod>2026-11-29</lastmod>`.
+  - Created structured `/llms.txt` documenting capabilities, tech stack, verified pricing packages, and case studies for LLMs (Perplexity, ChatGPT, Claude, Gemini).
+  - Updated `scripts/build.js` to copy `llms.txt` and `components/` directly into `dist/`.
+- **Active Navigation Highlighting**:
+  - Upgraded header navigation script to dynamically highlight active nav items on clean extensionless URLs.
+- **Build Verification**:
+  - Executed `npm run build` cleanly in 580ms. Confirmed `dist/` contains all updated HTML files, `components/`, `llms.txt`, and `sitemap.xml`.
+
 ## [2026-11-16] — Fix Vercel Deployment Failure & Build Pipeline Configuration
 
 ### Author
